@@ -9,6 +9,11 @@ const pages = {
         description: 'Découvrez Louis Grillon Performance : athlète de haut niveau en Trial, entraîneur de Trial et préparateur physique. Coaching, stages et accompagnement sportif personnalisé.'
     },
 
+    '/welcome': {
+        title: 'Bienvenue | Louis Grillon Performance',
+        description: 'Découvrez Louis Grillon Performance, son univers sportif, ses activités de coaching Trial, ses stages et son accompagnement en préparation physique.'
+    },
+
     '/about': {
         title: 'À propos | Louis Grillon Performance',
         description: 'Découvrez le parcours de Louis Grillon, athlète de haut niveau en Trial, entraîneur et préparateur physique.'
