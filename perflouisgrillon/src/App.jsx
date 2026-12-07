@@ -1,4 +1,3 @@
-
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import './App.css';
 import Home from './Components/Home/Home'
@@ -13,11 +12,13 @@ import PrivateRoute from './Components/Private/PrivateRoute';
 // import Signup from './Components/Signup/Signup'
 import Login from './Components/Login/Login'
 import Admin from './Components/Admin/Admin'
+import SEO from './Components/SEO/SEO'
 
 function App() {
 
   return (
-  <BrowserRouter>
+    <BrowserRouter>
+      <SEO />
       <div className="App">
         <Routes>
           <Route path="/" element={<Home />}/>
@@ -34,9 +35,8 @@ function App() {
           </Route>
         </Routes>
       </div>
-  </BrowserRouter> 
+    </BrowserRouter>
   );
 }
 
 export default App;
-
