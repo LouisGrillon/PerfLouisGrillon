@@ -2,7 +2,7 @@ import Footer from '../Footer/Footer'
 import Layout from '../Layout/Layout'
 import { Link } from 'react-router-dom'
 import React, { useState } from 'react'
-import useGalleryPhotos from '../../hooks/useGalleryPhotos'
+import useFireStore from '../../hooks/useFireStore'
 import CloseRounded from '@mui/icons-material/CloseRounded'
 import './Gallery.css'
 import '../Layout/Layout.css'
@@ -12,7 +12,7 @@ function Gallery() {
     const [tempImgSrc, setTempImgSrc] = useState('')
     const [openYears, setOpenYears] = useState([])
 
-    const { docs } = useGalleryPhotos()
+    const { docs } = useFireStore('images')
 
     const getImg = (url) => {
         setTempImgSrc(url)
