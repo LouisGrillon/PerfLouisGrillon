@@ -68,6 +68,24 @@ function SEO() {
         const metadata = page || pages['/']
         const url = `${SITE_URL}${path}`
 
+        // Identifier les pages administratives
+        const isPrivatePage = ['/login', '/admin'].includes(
+            path.toLowerCase()
+        )
+
+        // Gestion de l'indexation Google
+        if (isPrivatePage) {
+            updateMeta('name', 'robots', 'noindex, follow')
+        } else {
+            const robots = document.querySelector(
+                'meta[name="robots"]'
+            )
+
+            if (robots) {
+                robots.remove()
+            }
+        }
+
         // Titre de la page
         document.title = metadata.title
 
