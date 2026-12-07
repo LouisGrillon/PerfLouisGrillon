@@ -95,17 +95,7 @@ function Gallery() {
 
                 <div className="gallerySections">
 
-                    {/* Présentation de la galerie */}
-                    <header className="galleryIntro">
-                        <h1>Galerie photos Trial</h1>
-
-                        <p>
-                            Retrouvez en images le parcours sportif
-                            de Louis Grillon, ses compétitions et
-                            sa passion pour le Trial au fil des années.
-                        </p>
-                    </header>
-
+                    
                     {visibleYears.map((year) => {
                         const photos = groupedPhotos[year]
                         const isOpen = openYears.includes(year)
